@@ -1,0 +1,5 @@
+release-assets/
+*.exe
+*.blockmap
+*.yml
+.DS_Store
